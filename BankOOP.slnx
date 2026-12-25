@@ -1,0 +1,7 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="BankOOP.vcxproj" Id="93b6ba52-8904-4790-a92e-77c740ba29a6" />
+</Solution>

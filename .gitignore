@@ -1,0 +1,23 @@
+# Build output
+.vs/
+x64/
+x86/
+Debug/
+Release/
+*.user
+*.suo
+*.pdb
+*.obj
+*.ilk
+*.exe
+*.dll
+
+# Runtime data files (created by the program at runtime)
+Client.txt
+Clients.txt
+Users.txt
+LoginRegister.txt
+TransfersRecord.txt
+
+# Program output artifact
+0
